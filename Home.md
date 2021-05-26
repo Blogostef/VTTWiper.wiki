@@ -1,0 +1,1 @@
+I created this project because I needed a way to cleanup the text on VTT exports from Microsoft Teams.
